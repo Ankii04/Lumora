@@ -1,0 +1,58 @@
+name: lumora
+description: "Lumora - A beautiful app for two friends to connect, chat and create."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Backend
+  supabase_flutter: any
+
+  # UI & Fonts
+  google_fonts: any
+  flutter_animate: any
+  cached_network_image: any
+  cupertino_icons: any
+
+  # Rich Text Editor
+  flutter_quill: any
+
+  # PDF
+  pdf: any
+  printing: any
+
+  # Images & Files
+  path_provider: any
+  geolocator: any
+
+  # Utilities
+  intl: any
+  uuid: any
+  timeago: any
+  shared_preferences: any
+  emoji_picker_flutter: any
+  flutter_localizations:
+    sdk: flutter
+  share_plus: ^12.0.1
+  flutter_markdown: ^0.7.7+1
+  url_launcher: ^6.3.2
+  firebase_core: ^4.5.1
+  firebase_messaging: ^16.1.2
+  firebase_crashlytics: ^4.3.0
+  firebase_analytics: ^11.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
